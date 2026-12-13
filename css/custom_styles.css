@@ -2223,7 +2223,7 @@ html.light-mode .floating-theme-toggle:hover {
 }
 
 .presentation-body h3.text-center {
-    text-align: center;
+    text-align: center !important;
 }
 
 .presentation-body p {
@@ -2268,7 +2268,7 @@ html.light-mode .presentation-body h3 {
 }
 
 html.light-mode .presentation-body h3.text-center {
-    text-align: center;
+    text-align: center !important;
 }
 html.light-mode .presentation-body p {
     color: #555555;
