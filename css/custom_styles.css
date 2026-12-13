@@ -2220,6 +2220,9 @@ html.light-mode .floating-theme-toggle:hover {
     color: #ffffff;
     margin-bottom: 10px;
     line-height: 1.4;
+}
+
+.presentation-body h3.text-center {
     text-align: center;
 }
 
@@ -2262,6 +2265,10 @@ html.light-mode .presentation-card {
 }
 html.light-mode .presentation-body h3 {
     color: #111111;
+}
+
+html.light-mode .presentation-body h3.text-center {
+    text-align: center;
 }
 html.light-mode .presentation-body p {
     color: #555555;
