@@ -4,3 +4,4 @@ node_modules/
 *.log
 .idea/
 config.bat
+prepros-6.config

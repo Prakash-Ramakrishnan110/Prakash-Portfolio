@@ -1,35 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://prakash-portfolio-alpha.vercel.app/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/bg_12.png</image:loc>
+      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/bg_12.webp</image:loc>
       <image:title>Prakash Ramakrishnan - AI &amp; Software Developer</image:title>
       <image:caption>Official portrait and portfolio hero image of Prakash Ramakrishnan</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/front%20book_page-0001.png</image:loc>
+      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/front_book_page.webp</image:loc>
       <image:title>From Code to Innovation: Building Real-World Technology Products with AI - Book Cover</image:title>
       <image:caption>Cover of the published book From Code to Innovation by author Prakash Ramakrishnan</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/SearchTrust%20ML_%20Claim-Level%20Evaluation.png</image:loc>
+      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/searchtrust_cover.webp</image:loc>
       <image:title>SearchTrust ML: A Claim-Level Evaluation Protocol - Research Paper</image:title>
       <image:caption>Research paper cover for SearchTrust ML published on Zenodo by Prakash Ramakrishnan</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/Automated%20Assignment%20Evaluation%20System.png</image:loc>
+      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/aaes_cover.webp</image:loc>
       <image:title>Automated Assignment Evaluation System (AAES) - Research Paper</image:title>
       <image:caption>Research paper cover for AAES published on Zenodo</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/Automated%20Fairness%20Audit%20Pipeline.png</image:loc>
+      <image:loc>https://prakash-portfolio-alpha.vercel.app/images/fairness_cover.webp</image:loc>
       <image:title>Automated Fairness Audit and Bias Mitigation Pipeline - Research Paper</image:title>
       <image:caption>Research paper cover for Fairness Audit Pipeline published on Zenodo</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://prakash-portfolio-alpha.vercel.app/images/niral_logo.webp</video:thumbnail_loc>
+      <video:title>GEOCOMMAND - GIS Encroachment Monitoring System Demo</video:title>
+      <video:description>Live demonstration of GEOCOMMAND, a database and GIS-based mapping system for real-time encroachment monitoring. Top 100 Finalist, Naan Mudhalvan Niral Thiruvizha 3.0.</video:description>
+      <video:content_loc>https://prakash-portfolio-alpha.vercel.app/images/geocommand_video.mp4</video:content_loc>
+      <video:publication_date>2026-10-01</video:publication_date>
+    </video:video>
   </url>
 </urlset>
