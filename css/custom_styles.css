@@ -2220,6 +2220,7 @@ html.light-mode .floating-theme-toggle:hover {
     color: #ffffff;
     margin-bottom: 10px;
     line-height: 1.4;
+    text-align: center;
 }
 
 .presentation-body p {
